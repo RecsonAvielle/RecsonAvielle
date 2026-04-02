@@ -1,6 +1,13 @@
 <p align="center">
-  <i>Silent breeze, the wind's calling, passing by.</i><br>
-  <i>Rustling leaves wake me from my sleep, drifting away~</i>
+  <i>Silent breeze</i><br>
+  <i>The wind’s calling</i><br>
+  <i>Passing by</i>
+</p>
+
+<p align="center">
+  <i>Rustling leaves</i><br>
+  <i>Wake me from my sleep</i><br>
+  <i>Drifting away~</i>
 </p>
 
 <!--
