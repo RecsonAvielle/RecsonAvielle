@@ -1,4 +1,7 @@
-## Hi there 👋
+<p align="center">
+  <i>Silent breeze, the wind's calling, passing by.</i><br>
+  <i>Rustling leaves wake me from my sleep, drifting away~</i>
+</p>
 
 <!--
 **RecsonAvielle/RecsonAvielle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
