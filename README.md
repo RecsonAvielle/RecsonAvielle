@@ -1,14 +1,9 @@
 <p align="center">
-  <i>Silent breeze</i><br>
-  <i>The wind’s calling</i><br>
-  <i>Passing by</i>
+  <i>In the blur of one's vision, cloudiness swells.</i><br>
+  <i>Embrace the storm, and you shall see within the fog of obscuration.</i><br>
+  <i>Or something like that~</i>
 </p>
 
-<p align="center">
-  <i>Rustling leaves</i><br>
-  <i>Wake me from my sleep</i><br>
-  <i>Drifting away~</i>
-</p>
 
 <!--
 **RecsonAvielle/RecsonAvielle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
